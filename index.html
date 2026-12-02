@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Liquidity and execution diagnostics</title><style>body{font:1rem system-ui;margin:auto;padding:1rem;max-width:55rem;background:#ebf1f6;color:#173042}main{background:white;border-radius:12px;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><main><h1>Liquidity and execution diagnostics</h1><p>These public market prints are not client fills. Trade aggressor was unavailable, so signed effective spread is not reported. Non-zero conditions, cancellations, zero/missing prices and crossed quotes excluded; session not independently inferred. No arrival-price shortfall or market-impact claim.</p><p><a href="https://datashop.cboe.com/equity-etf-trades">Source methodology</a> | <a href="results.json" download>Download results JSON</a></p><h2>Observed results and provenance</h2><pre>{
+  &quot;dataset_url&quot;: &quot;https://datashop.cboe.com/download/sample/213&quot;,
+  &quot;source_archive_sha256&quot;: &quot;d81e09b099e25f77c210b2e5fe72b217d38bba27ba45aa327a7917e6280ae0ee&quot;,
+  &quot;metrics&quot;: {
+    &quot;source_day&quot;: &quot;2016-06-01&quot;,
+    &quot;exports&quot;: {
+      &quot;IWM&quot;: {
+        &quot;rows&quot;: 53920,
+        &quot;median_quoted_full_spread_bps&quot;: 0.865838347980875,
+        &quot;outside_nbbo&quot;: 3482,
+        &quot;unknown_aggressor&quot;: 53920,
+        &quot;mean_signed_effective_full_spread_bps&quot;: null
+      }
+    },
+    &quot;excluded_rows&quot;: 54581
+  }
+}</pre></main></html>

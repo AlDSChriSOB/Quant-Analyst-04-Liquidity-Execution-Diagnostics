@@ -1,0 +1,17 @@
+{
+  "dataset_url": "https://datashop.cboe.com/download/sample/213",
+  "source_archive_sha256": "d81e09b099e25f77c210b2e5fe72b217d38bba27ba45aa327a7917e6280ae0ee",
+  "metrics": {
+    "source_day": "2016-06-01",
+    "exports": {
+      "IWM": {
+        "rows": 53920,
+        "median_quoted_full_spread_bps": 0.865838347980875,
+        "outside_nbbo": 3482,
+        "unknown_aggressor": 53920,
+        "mean_signed_effective_full_spread_bps": null
+      }
+    },
+    "excluded_rows": 54581
+  }
+}
